@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #0A0C0B;
+  --color-surface: #141816;
+  --color-surface-elevated: #1A201D;
+  --color-border-subtle: #232A26;
+  --color-neon: #39FF14;
+  --color-neon-soft: #66FF00;
+  --color-muted: #B0B8B4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0A0C0B;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #0A0C0B;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Webflow-style primary and secondary button transitions */
+.btn-primary-wkf {
+  border: 1px solid #39FF14;
+  background-color: #39FF14;
+  color: #0A0C0B;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary-wkf:hover {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: #0A0C0B;
+}
+
+.btn-secondary-wkf {
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background-color: transparent;
+  color: #FFFFFF;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-secondary-wkf:hover {
+  border-color: #39FF14;
+  background-color: #39FF14;
+  color: #0A0C0B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

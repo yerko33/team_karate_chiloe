@@ -1,0 +1,6 @@
+{
+  "name": "Team Chiloé Karate WKF Oficial",
+  "description": "Club y academia de Karate Olímpico WKF en Chiloé, Región de Los Lagos, Chile. Clases de Karate Kids, juveniles, adultos y equipo de competencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
